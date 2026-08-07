@@ -1,8 +1,0 @@
---type-add=php=.gne
---type-add=css=.scss,.sass
---type-add=html=.txt,.mustache
-
---nojs
---nocss
---nophp
---nohtml
