@@ -1,8 +1,27 @@
 # Ross' dotfiles
 
-A backup of the important dotfiles that I use. Cobbled together from many sources:
+The shareable parts of my Mac configuration. This is a **snapshot**, exported
+occasionally from the private repo that actually configures my machines — where
+everything is symlinked into place and kept current. Expect this copy to lag; it's
+here for reference and borrowing, not as an installer.
 
-* `.hushlogin` and `.osx`: Mathias Bynens' awesome [dotfiles](https://github.com/mathiasbynens/dotfiles), from which this was forked.
-* `.bash_profile`: [Phil Dokas](https://github.com/pdokas), plus a dash of [dotfiles](https://github.com/mathiasbynens/dotfiles).
+What's here:
 
-If you'd like to use these, you'll need to remove my username, `harmes`, and replace it with yours.
+- **`.zshrc`** — interactive shell config: history tuning, aliases, and small
+  functions (`killport`, `server`, `dataurl`, …), plus the Starship prompt hookup.
+- **`Brewfile`** — everything Homebrew installs on my machines: CLI tools, fonts,
+  GUI apps, and Mac App Store entries, with a comment on what each is for.
+- **`macos-defaults.sh`** — macOS `defaults` for a new machine: keyboard repeat,
+  Finder, trackpad, UI sounds, with an opt-in section of extras.
+- **`Clear Dark.terminal`** — my Terminal.app profile (colors + Hack font).
+- **`.config/lsd/`** — config and a Cobalt-inspired theme for
+  [lsd](https://github.com/lsd-rs/lsd).
+- **`claude/global-CLAUDE.md`** — my user-level [Claude Code](https://claude.com/claude-code)
+  instructions: git/PR workflow, engineering defaults, task-list mechanics.
+- **`claude/CLAUDE-web-template.md`** — the starting `CLAUDE.md` for a new web
+  project.
+- **`claude/status-line.sh`** — Claude Code statusline, vendored from a
+  third-party repo and pinned to a reviewed commit (see its header).
+- **`.prettierrc`** — my Prettier defaults.
+
+Take whatever's useful.
