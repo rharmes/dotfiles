@@ -2,8 +2,7 @@
 
 The shareable parts of my Mac configuration. This is a **snapshot**, exported
 occasionally from the private repo that actually configures my machines — where
-everything is symlinked into place and kept current. Expect this copy to lag; it's
-here for reference and borrowing, not as an installer.
+everything is symlinked into place and kept current.
 
 What's here:
 
@@ -20,8 +19,6 @@ What's here:
   instructions: git/PR workflow, engineering defaults, task-list mechanics.
 - **`claude/CLAUDE-web-template.md`** — the starting `CLAUDE.md` for a new web
   project.
-- **`claude/status-line.sh`** — Claude Code statusline, vendored from a
-  third-party repo and pinned to a reviewed commit (see its header).
 - **`.prettierrc`** — my Prettier defaults.
 
 Take whatever's useful.
